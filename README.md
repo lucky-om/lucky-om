@@ -88,18 +88,6 @@
 
 ---
 
-<h2 align="center">🏆 GITHUB TROPHIES</h2>
-
-<p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=lucky-om&theme=radical&no-frame=true&no-bg=true&row=2&column=4&margin-w=10&margin-h=10"
-    width="95%"
-    alt="GitHub Trophies"
-  />
-</p>
-
----
-
 <h2 align="center">📊 GITHUB STATS</h2>
 
 <p align="center">
