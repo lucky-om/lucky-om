@@ -101,18 +101,6 @@
     width="48%"
     alt="Top Languages"
   />
-  
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lucky-om&theme=moonlight&animation=load"
-  width="48%"
-  alt="Top Languages by Repo"
-  />
-
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lucky-om&theme=moonlight&animation=load"
-  width="48%"
-  alt="Top Language's by Commit"
-  /> 
 </p>
 
 ---
@@ -280,8 +268,6 @@ Advanced OSINT                 ███████████░░░░░�
 </p>
 
 ---
-
-<h2 align="center">🌌 LUCKYVERSE</h2>
 
 <p align="center">
   <a href="https://luckyverse.tech">
