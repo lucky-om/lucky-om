@@ -116,13 +116,18 @@
 </p>
 
 ---
-
+<h2 align="center">📊 GITHUB Analytics </h2>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky-om&theme=radical" />
 </p>
 
 ---
 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky-om&theme=moonlight&animation=load&name=Lucky)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lucky-om&theme=moonlight&animation=load)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lucky-om&theme=moonlight&animation=load)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lucky-om&theme=moonlight&animation=load)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lucky-om&theme=moonlight&animation=load&utcOffset=0)
 # 🐍 Snake Game
 
 <p align="center">
