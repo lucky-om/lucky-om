@@ -117,18 +117,6 @@
 
 ---
 
-<h2 align="center">📈 GITHUB CONTRIBUTION GRAPH</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=lucky-om&theme=redical&hide_border=true&bg_color=0D0D0D&color=FF0033&line=FF0033&point=FFFFFF&area=true"
-    width="100%"
-    alt="GitHub Contribution Graph"
-  />
-</p>
-
----
-
 # 🐍 Snake Game
 
 <p align="center">
@@ -287,17 +275,6 @@ Advanced OSINT                 ███████████░░░░░�
 
 <p align="center">
   <b>Cybersecurity • Development • AI • Research • Experiments</b>
-</p>
-
----
-
-<h2 align="center">💬 RANDOM TRANSMISSION</h2>
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3500&pause=900&color=FF0033&center=true&vCenter=true&width=850&lines=Learn.+Build.+Break.+Fix.+Repeat.;Curiosity+is+the+real+exploit.;Build+systems.+Understand+systems."
-    alt="Quote Animation"
-  />
 </p>
 
 ---
