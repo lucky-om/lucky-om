@@ -101,6 +101,18 @@
     width="48%"
     alt="Top Languages"
   />
+  
+<img
+src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lucky-om&theme=moonlight&animation=load"
+  width="48%"
+  alt="Top Languages by Repo"
+  />
+
+<img
+src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lucky-om&theme=moonlight&animation=load"
+  width="48%"
+  alt="Top Language's by Commit"
+  /> 
 </p>
 
 ---
@@ -113,21 +125,18 @@
     width="70%"
     alt="GitHub Streak"
   />
+  
 </p>
 
 ---
 <h2 align="center">📊 GITHUB Analytics </h2>
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky-om&theme=radical" />
+  
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky-om&theme=moonlight&animation=load&name=Lucky)
 </p>
 
 ---
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucky-om&theme=moonlight&animation=load&name=Lucky)
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lucky-om&theme=moonlight&animation=load)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lucky-om&theme=moonlight&animation=load)
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lucky-om&theme=moonlight&animation=load)
-![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lucky-om&theme=moonlight&animation=load&utcOffset=0)
 # 🐍 Snake Game
 
 <p align="center">
